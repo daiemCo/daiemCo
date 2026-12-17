@@ -1,5 +1,21 @@
 [
   {
+    "id": "item-1797502768315",
+    "serialNumber": 515,
+    "ownerKey": "owner-1796835144027-yhm3xz8o",
+    "createdAt": "١٧‏/١٢‏/٢٠٢٦ - ٠١:١٩ م",
+    "title": "عمارة بيع",
+    "area": "كريتر - عدن",
+    "type": "بيع",
+    "saleStatus": "متوفر",
+    "price": "500الف سعودي",
+    "phone": "781760406",
+    "images": [
+      "https://raw.githubusercontent.com/daiemCo/daiemCo/main/images/1797502762170-1-aqar.jpg"
+    ],
+    "desc": "عقار عدن | عمارة للبيع في عدن (كريتر - قلب السوق) — بمساحة ×خمسة عشر، تتكون من محل تجاري ودورين (كل دور غرفتين وصالة وحمامين ومطبخ)، بسعر مميز.\nلمعرفة المساحة والسعر وباقي التفاصيل )"
+  },
+  {
     "id": "item-1797502234350",
     "serialNumber": 514,
     "ownerKey": "owner-1796835144027-yhm3xz8o",
