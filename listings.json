@@ -1,5 +1,21 @@
 [
   {
+    "id": "item-1798281388022",
+    "serialNumber": 547,
+    "ownerKey": "owner-1796835144027-yhm3xz8o",
+    "createdAt": "٢٦‏/١٢‏/٢٠٢٦ - ٠١:٣٦ م",
+    "title": "شقة بيع",
+    "area": "التقنيه",
+    "type": "بيع",
+    "saleStatus": "متوفر",
+    "price": "46 ألف",
+    "phone": "771687880",
+    "images": [
+      "https://raw.githubusercontent.com/daiemCo/daiemCo/main/images/1798281376122-1-aqar.jpg"
+    ],
+    "desc": "شقه للبيع🏡 في التقنية العماير الخضر دور ثالث قبل الأخير مكون من➡ مجلس وحمام منفصل وثلاث غرف وصالة ومطبخ وحمامين لوكس السعر ألف دولار💵💲💰 أو مايعادلها بالسعودي للتواصل"
+  },
+  {
     "id": "item-1798223881689",
     "serialNumber": 546,
     "ownerKey": "owner-1796835144027-yhm3xz8o",
